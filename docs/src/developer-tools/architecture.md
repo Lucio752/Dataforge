@@ -26,7 +26,7 @@ A `Topic` can be identified by the naming schema: `<name>.topic.m5o` and should 
 
 A `Design` maps multiple `Tables` together via `Joins` and represent the query context required for the actual analysis.
 
-Each `Design` is also a `Source`, and thus can be refered to by the `Joins` it defines.
+Each `Design` is also a `Source`, and thus can be referred to by the `Joins` it defines.
 
 ```
 # defines a Design named `sample`
@@ -181,6 +181,8 @@ The `.m5o` file extension is unique to Meltano but adheres to the [HOCON (Human-
       primary_key = yes
       # Define GUI visibility
       hidden = yes
+      # Define required-for-query and thus preselected and unchangeable in GUI
+      required = true
       # Define data type so ELT process properly updates the data warehouse
       type = string
       # Define the SQL that selects this column
