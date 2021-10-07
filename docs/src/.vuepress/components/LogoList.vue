@@ -5,37 +5,37 @@ export default {
         return {
             logos: [
                 {
-                    url: '/meltano-logo.svg',
-                    alt: 'Meltano Logo (Color)',
-                    label: 'Meltano Logo'
+                    url: '/Meltano-Melty-logo-stacked.svg',
+                    alt: 'Meltano Logo (Purple)',
+                    label: 'Meltano Logo (Purple)',
                 },
                 {
-                    url: '/meltano-logo-black.svg',
+                    url: '/Meltano-Melty-logo-stacked-black.svg',
                     alt: 'Meltano Logo (Black)',
-                    label: 'Meltano Logo (Black)'
+                    label: 'Meltano Logo (Black)',
                 },
                 {
-                    url: '/meltano-logo-white.svg',
+                    url: '/Meltano-Melty-logo-stacked-white.svg',
                     alt: 'Meltano Logo (White)',
                     label: 'Meltano Logo (White)',
-                    theme: 'dark'
+                    theme: 'dark',
                 },
                 {
-                    url: '/meltano-logo-with-text.svg',
-                    alt: 'Meltano Logo with Text',
-                    label: 'Meltano Logo with Text',
+                    url: '/Meltano-Melty-logo.svg',
+                    alt: 'Meltano Logo (Purple)',
+                    label: 'Meltano Logo with Text (Purple)',
                 },
                 {
-                    url: '/meltano-logo-with-text-black.svg',
-                    alt: 'Meltano Logo with Text (Black)',
+                    url: '/Meltano-Melty-logo-black.svg',
+                    alt: 'Meltano Logo (Black)',
                     label: 'Meltano Logo with Text (Black)',
                 },
                 {
-                    url: '/meltano-logo-with-text-white.svg',
-                    alt: 'Meltano Logo with Text (White)',
+                    url: '/Meltano-Melty-logo-white.svg',
+                    alt: 'Meltano Logo (White)',
                     label: 'Meltano Logo with Text (White)',
-                    theme: 'dark'
-                }
+                    theme: 'dark',
+                },
             ]
         }
     }
